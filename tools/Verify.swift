@@ -56,10 +56,10 @@ func verify(_ url:URL) throws {
     }
     check(count==fingerprints.count,url.lastPathComponent+" duplicate frames")
     check(levels[5]>levels[0]+12,url.lastPathComponent+" noon / midnight")
-    print("\(url.lastPathComponent)   \(size)   12/12 帧   h24 ✓   正午亮度 \(levels[5])   午夜亮度 \(levels[0])")
+    print("\(url.lastPathComponent)   \(size)   12/12 frames (12 帧)   h24 ✓   Noon / 正午 \(levels[5])   Midnight / 午夜 \(levels[0])")
 }
 guard let entries = fm.enumerator(at:root,includingPropertiesForKeys:nil) else {fatalError("Cannot read directory")}
 let urls = entries.compactMap{$0 as? URL}.filter{$0.pathExtension.lowercased()=="heic"}.sorted{$0.path < $1.path}
 check(!urls.isEmpty,"No files")
 for file in urls {try autoreleasepool{try verify(file)}}
-print("通过 \(urls.count) 个文件，共 \(urls.count*12) 帧。")
+print("Verified \(urls.count) files and \(urls.count*12) frames.  已通过 \(urls.count) 个文件、\(urls.count*12) 帧的校验。")

@@ -1,0 +1,43 @@
+OnePhoto24  v1.1.0
+20 dynamic wallpapers for Mac   /   4K 3840 × 2160   /   12 times of day
+
+Set up your wallpaper
+
+1. After unzipping, keep the whole folder in a permanent location such as Pictures. Open index.html for the offline gallery. Select English or 简体中文 at the top.
+2. Choose a .heic file from wallpapers/huaxia or wallpapers/world.
+3. Open Apple menu → System Settings → Wallpaper. Under Your Photos, click Add Photo → Choose File. Select your .heic file and click Open.
+   You can also drag the file from Finder onto the thumbnail at the top of Wallpaper settings.
+4. If a mode menu appears, select Dynamic. Keep the file in place. You can close the gallery. No extra app is required.
+
+Each wallpaper changes at the scheduled times below using your Mac’s local clock. The six-second animation is a preview.
+00:00   05:00   06:00   07:15   09:00   12:00   15:00   16:45   17:45   18:30   19:15   20:30
+
+Chinese Art
+
+West Lake · Leifeng Pagoda Reflected    wallpapers/huaxia/west-lake.heic
+Guilin · A Raft on the Li River    wallpapers/huaxia/li-river.heic
+Dunhuang · By Crescent Lake    wallpapers/huaxia/crescent-lake.heic
+Great Wall · Autumn on the Ridge    wallpapers/huaxia/great-wall.heic
+Huangshan · Pines Above the Clouds    wallpapers/huaxia/huangshan.heic
+Forbidden City · Snow at the Corner Tower    wallpapers/huaxia/forbidden-city.heic
+Wuzhen · Lanterns on the Canal    wallpapers/huaxia/wuzhen.heic
+Zhangjiajie · Clouds Between the Peaks    wallpapers/huaxia/zhangjiajie.heic
+Yuanyang · Rice Terraces in Gold    wallpapers/huaxia/yuanyang.heic
+Nalati · Pastures Below the Snowline    wallpapers/huaxia/nalati.heic
+
+World Landscapes
+
+Moraine Lake · First Light on the Ten Peaks    wallpapers/world/moraine-lake.heic
+Matterhorn · An Alpine Mirror at Sunset    wallpapers/world/matterhorn.heic
+Yosemite · A Valley Panorama    wallpapers/world/yosemite.heic
+Faroe Islands · A Waterfall Meets the Sea    wallpapers/world/faroe-islands.heic
+Namib Sand Sea · Light Along the Dune    wallpapers/world/namib-sand-sea.heic
+Santa Cruz Sandbar · Between Two Seas    wallpapers/world/santa-cruz-sandbar.heic
+Manarola · A Fishing Village on the Cliffs    wallpapers/world/manarola.heic
+Torres del Paine · Peaks at Dawn    wallpapers/world/torres-del-paine.heic
+La Digue · Granite and Tide    wallpapers/world/la-digue.heic
+Whitehaven Beach · Shallows Around the Sand    wallpapers/world/whitehaven-beach.heic
+
+See CREDITS.md for photo credits and licenses.
+https://wangate.github.io/OnePhoto24/?lang=en
+https://support.apple.com/guide/mac-help/mchlp3013/mac

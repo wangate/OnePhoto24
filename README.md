@@ -1,56 +1,70 @@
-# OnePhoto24 · 朝暮壁纸
+# OnePhoto24 · Dynamic Wallpapers for Mac
 
-一张风景，从晨光到夜色。14 款 Mac 动态壁纸，每张都是 **4K（3840 × 2160）**，随 Mac 本地时间切换 12 个时段，无需安装软件。
+**English** · [简体中文](README.zh-CN.md)
 
-[先试一张 · 西湖 HEIC](https://github.com/wangate/OnePhoto24/releases/download/v1.0.0/west-lake.heic)　·　[在线画廊](https://wangate.github.io/OnePhoto24/)　·　[下载全部 14 款 · ZIP 约 755 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.0.0/OnePhoto24-4K.zip)　·　[所有下载](https://github.com/wangate/OnePhoto24/releases/tag/v1.0.0)
+See the first light on Torres del Paine or watch the lanterns come on in Wuzhen. Each of these **20 4K wallpapers** (3840 × 2160) contains 12 views of the same scene. macOS switches between them using your local time, with no extra app.
 
-## 下载后，怎样设成 Mac 动态墙纸？
+**[Open the gallery](https://wangate.github.io/OnePhoto24/?lang=en)**　·　[Try Manarola · 52.6 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/manarola.heic)　·　[Download all 20 · ZIP, 1.09 GB](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/OnePhoto24-4K.zip)　·　[Release notes](https://github.com/wangate/OnePhoto24/releases/tag/v1.1.0)
 
-1. **下载原文件。** 在下方点「下载 HEIC」，将 `.heic` 存到「图片」里的固定文件夹。如果下载了整套 ZIP，先双击解压，再到 `wallpapers` 下的 `huaxia` 或 `world` 选一张。
-2. **打开墙纸设置。** 点屏幕左上角的苹果菜单  → **系统设置 → 墙纸**，向下找到「你的照片」。
-3. **选中刚下载的文件。** 点 **添加照片 → 选取文件**，选择 `.heic`，再点 **打开**。也可以从访达把文件拖到「墙纸」设置顶部的缩略图上。
-4. **确认动态模式。** 如果墙纸名称旁出现模式菜单，选 **动态**，避开固定的「浅色」或「深色」。现在可以关闭网页和设置窗口，请保留原文件。
+## Set up a dynamic wallpaper on your Mac
 
-> **要下载的是 `.heic`。** 图片和 GIF 仅供预览，GitHub 的「Code → Download ZIP」和「Source code」包含画廊、预览与校验工具，不含 HEIC。桌面会按时段切换，6 秒循环只用于演示。
+1. **Download a HEIC.** Click **Download HEIC** under any picture below. Save the file somewhere permanent, such as Pictures. If you downloaded the collection, unzip it and choose one file from `wallpapers/huaxia` or `wallpapers/world`.
+2. **Open Wallpaper settings.** Go to Apple menu → **System Settings → Wallpaper** and scroll to **Your Photos**.
+3. **Select the file.** Click **Add Photo → Choose File**, select the `.heic` and click **Open**. You can also drag the file from Finder onto the thumbnail at the top of Wallpaper settings.
+4. **Choose Dynamic** if a mode menu appears. Keep the file in place. You can close the gallery and System Settings.
 
-不同版本的菜单名称可能稍有差异。可参阅 [Apple 官方墙纸设置指南](https://support.apple.com/zh-cn/guide/mac-help/mchlp3013/mac)。
+> **Use the .heic file for your desktop.** JPGs and six-second GIFs are previews. GitHub’s **Code → Download ZIP** and **Source code** archives contain the gallery and tools only. For the full collection, choose [OnePhoto24-4K.zip](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/OnePhoto24-4K.zip).
 
-## 华夏朝暮
+Menu names vary by macOS version. [Apple’s wallpaper guide](https://support.apple.com/guide/mac-help/mchlp3013/mac)
 
-点图看 6 秒昼夜变化，点图下方的 **下载 HEIC** 保存原文件。
+## World Landscapes
 
-|  |  |
-| :---: | :---: |
-| [![西湖 · 雷峰塔影，点击看 6 秒昼夜预览](previews/huaxia/west-lake.jpg)](previews/huaxia/west-lake.gif)<br>**西湖 · 雷峰塔影**<br>[下载 HEIC · 48.0 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.0.0/west-lake.heic)　[看动图](previews/huaxia/west-lake.gif) | [![桂林 · 漓江渔筏，点击看 6 秒昼夜预览](previews/huaxia/li-river.jpg)](previews/huaxia/li-river.gif)<br>**桂林 · 漓江渔筏**<br>[下载 HEIC · 49.9 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.0.0/li-river.heic)　[看动图](previews/huaxia/li-river.gif) |
-| [![敦煌 · 月牙泉畔，点击看 6 秒昼夜预览](previews/huaxia/crescent-lake.jpg)](previews/huaxia/crescent-lake.gif)<br>**敦煌 · 月牙泉畔**<br>[下载 HEIC · 49.6 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.0.0/crescent-lake.heic)　[看动图](previews/huaxia/crescent-lake.gif) | [![长城 · 金岭秋色，点击看 6 秒昼夜预览](previews/huaxia/great-wall.jpg)](previews/huaxia/great-wall.gif)<br>**长城 · 金岭秋色**<br>[下载 HEIC · 51.0 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.0.0/great-wall.heic)　[看动图](previews/huaxia/great-wall.gif) |
-| [![黄山 · 松迎云海，点击看 6 秒昼夜预览](previews/huaxia/huangshan.jpg)](previews/huaxia/huangshan.gif)<br>**黄山 · 松迎云海**<br>[下载 HEIC · 49.4 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.0.0/huangshan.heic)　[看动图](previews/huaxia/huangshan.gif) | [![故宫 · 角楼晴雪，点击看 6 秒昼夜预览](previews/huaxia/forbidden-city.jpg)](previews/huaxia/forbidden-city.gif)<br>**故宫 · 角楼晴雪**<br>[下载 HEIC · 53.9 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.0.0/forbidden-city.heic)　[看动图](previews/huaxia/forbidden-city.gif) |
-| [![乌镇 · 水巷灯影，点击看 6 秒昼夜预览](previews/huaxia/wuzhen.jpg)](previews/huaxia/wuzhen.gif)<br>**乌镇 · 水巷灯影**<br>[下载 HEIC · 52.8 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.0.0/wuzhen.heic)　[看动图](previews/huaxia/wuzhen.gif) | [![张家界 · 峰林云渡，点击看 6 秒昼夜预览](previews/huaxia/zhangjiajie.jpg)](previews/huaxia/zhangjiajie.gif)<br>**张家界 · 峰林云渡**<br>[下载 HEIC · 46.9 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.0.0/zhangjiajie.heic)　[看动图](previews/huaxia/zhangjiajie.gif) |
-| [![元阳 · 梯田流金，点击看 6 秒昼夜预览](previews/huaxia/yuanyang.jpg)](previews/huaxia/yuanyang.gif)<br>**元阳 · 梯田流金**<br>[下载 HEIC · 49.3 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.0.0/yuanyang.heic)　[看动图](previews/huaxia/yuanyang.gif) | [![那拉提 · 雪岭牧歌，点击看 6 秒昼夜预览](previews/huaxia/nalati.jpg)](previews/huaxia/nalati.gif)<br>**那拉提 · 雪岭牧歌**<br>[下载 HEIC · 49.9 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.0.0/nalati.heic)　[看动图](previews/huaxia/nalati.gif) |
-
-## 全球景观
+**New in v1.1.0** · Six new scenes, from the Namib dunes to Whitehaven Beach. Click a picture to preview a day in six seconds.
 
 |  |  |
 | :---: | :---: |
-| [![梦莲湖 · 十峰初照，点击看 6 秒昼夜预览](previews/world/moraine-lake.jpg)](previews/world/moraine-lake.gif)<br>**梦莲湖 · 十峰初照**<br>[下载 HEIC · 76.7 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.0.0/moraine-lake.heic)　[看动图](previews/world/moraine-lake.gif) | [![马特洪峰 · 晚霞如镜，点击看 6 秒昼夜预览](previews/world/matterhorn.jpg)](previews/world/matterhorn.gif)<br>**马特洪峰 · 晚霞如镜**<br>[下载 HEIC · 43.3 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.0.0/matterhorn.heic)　[看动图](previews/world/matterhorn.gif) |
-| [![优胜美地 · 峡谷长卷，点击看 6 秒昼夜预览](previews/world/yosemite.jpg)](previews/world/yosemite.gif)<br>**优胜美地 · 峡谷长卷**<br>[下载 HEIC · 57.2 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.0.0/yosemite.heic)　[看动图](previews/world/yosemite.gif) | [![法罗群岛 · 入海瀑布，点击看 6 秒昼夜预览](previews/world/faroe-islands.jpg)](previews/world/faroe-islands.gif)<br>**法罗群岛 · 入海瀑布**<br>[下载 HEIC · 70.3 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.0.0/faroe-islands.heic)　[看动图](previews/world/faroe-islands.gif) |
+| [![Namib Sand Sea · Light Along the Dune · 6s preview](previews/world/namib-sand-sea.jpg)](previews/world/namib-sand-sea.gif)<br>**Namib Sand Sea · Light Along the Dune**<br>[Download HEIC · 51.4 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/namib-sand-sea.heic)　[6s preview](previews/world/namib-sand-sea.gif)<br><sub>[Diego Delso](https://commons.wikimedia.org/wiki/File:Duna_en_Sossusvlei,_Namibia,_2018-08-06,_DD_002.jpg), [delso.photo](https://www.delso.photo/) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)</sub> | [![Santa Cruz Sandbar · Between Two Seas · 6s preview](previews/world/santa-cruz-sandbar.jpg)](previews/world/santa-cruz-sandbar.gif)<br>**Santa Cruz Sandbar · Between Two Seas**<br>[Download HEIC · 80.2 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/santa-cruz-sandbar.heic)　[6s preview](previews/world/santa-cruz-sandbar.gif)<br><sub>[Aldous Mariano Cariño](https://commons.wikimedia.org/wiki/File:Sta._Cruz_Sand_Bar.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)</sub> |
+| [![Manarola · A Fishing Village on the Cliffs · 6s preview](previews/world/manarola.jpg)](previews/world/manarola.gif)<br>**Manarola · A Fishing Village on the Cliffs**<br>[Download HEIC · 52.6 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/manarola.heic)　[6s preview](previews/world/manarola.gif)<br><sub>[Salvatore Gerace](https://commons.wikimedia.org/wiki/File:Manarola_%2851334381296%29.jpg) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)</sub> | [![Torres del Paine · Peaks at Dawn · 6s preview](previews/world/torres-del-paine.jpg)](previews/world/torres-del-paine.gif)<br>**Torres del Paine · Peaks at Dawn**<br>[Download HEIC · 57.9 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/torres-del-paine.heic)　[6s preview](previews/world/torres-del-paine.gif)<br><sub>[Christopher Michel](https://commons.wikimedia.org/wiki/File:Sunrise_at_the_End_of_the_Earth_%2815628242938%29.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)</sub> |
+| [![La Digue · Granite and Tide · 6s preview](previews/world/la-digue.jpg)](previews/world/la-digue.gif)<br>**La Digue · Granite and Tide**<br>[Download HEIC · 44.1 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/la-digue.heic)　[6s preview](previews/world/la-digue.gif)<br><sub>[Giles Laurent](https://commons.wikimedia.org/wiki/File:198_Granite_rock_in_La_Digue_Island_at_sunset_Photo_by_Giles_Laurent.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)</sub> | [![Whitehaven Beach · Shallows Around the Sand · 6s preview](previews/world/whitehaven-beach.jpg)](previews/world/whitehaven-beach.gif)<br>**Whitehaven Beach · Shallows Around the Sand**<br>[Download HEIC · 39.7 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/whitehaven-beach.heic)　[6s preview](previews/world/whitehaven-beach.gif)<br><sub>[Hush Neo](https://commons.wikimedia.org/wiki/File:Whitehaven_Beach_-_Northern_End.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)</sub> |
 
-摄影作品分别来自 Chensiyuan、Giles Laurent、Dllu 和 Eric Welch。原作、改动说明及相应的 CC BY-SA 4.0 或 CC0 许可见 [摄影署名与许可](CREDITS.md)。
+### From the original collection
 
-## 常见问题
+|  |  |
+| :---: | :---: |
+| [![Moraine Lake · First Light on the Ten Peaks · 6s preview](previews/world/moraine-lake.jpg)](previews/world/moraine-lake.gif)<br>**Moraine Lake · First Light on the Ten Peaks**<br>[Download HEIC · 76.7 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/moraine-lake.heic)　[6s preview](previews/world/moraine-lake.gif)<br><sub>[Chensiyuan](https://commons.wikimedia.org/wiki/File:1_moraine_lake_pano_2019.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)</sub> | [![Matterhorn · An Alpine Mirror at Sunset · 6s preview](previews/world/matterhorn.jpg)](previews/world/matterhorn.gif)<br>**Matterhorn · An Alpine Mirror at Sunset**<br>[Download HEIC · 43.3 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/matterhorn.heic)　[6s preview](previews/world/matterhorn.gif)<br><sub>[Giles Laurent](https://commons.wikimedia.org/wiki/File:043_Matterhorn_reflecting_in_Stellisee_at_sunset_Photo_by_Giles_Laurent.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)</sub> |
+| [![Yosemite · A Valley Panorama · 6s preview](previews/world/yosemite.jpg)](previews/world/yosemite.gif)<br>**Yosemite · A Valley Panorama**<br>[Download HEIC · 57.2 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/yosemite.heic)　[6s preview](previews/world/yosemite.gif)<br><sub>[Dllu](https://commons.wikimedia.org/wiki/File:Tunnel_view_at_Yosemite_dllu.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)</sub> | [![Faroe Islands · A Waterfall Meets the Sea · 6s preview](previews/world/faroe-islands.jpg)](previews/world/faroe-islands.gif)<br>**Faroe Islands · A Waterfall Meets the Sea**<br>[Download HEIC · 70.3 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/faroe-islands.heic)　[6s preview](previews/world/faroe-islands.gif)<br><sub>[Eric Welch](https://commons.wikimedia.org/wiki/File:Faroe_Islands_%28Unsplash_eRwWGWkh0vU%29.jpg) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)</sub> |
 
-**设置后为什么看起来没动？** 每张壁纸只有 12 个切换时刻。例如 15:00 到 16:45 之间会保持同一幅画面。先确认文件后缀是 `.heic`，再检查是否选了固定的浅色或深色。可以在[画廊](https://wangate.github.io/OnePhoto24/)点「此刻」，对照当前时段。
+## Chinese Art
 
-**下载后在哪找？** 在访达打开「下载」文件夹，或从浏览器的下载列表点「在访达中显示」。如果浏览器直接显示图片，回到本页，按住 Control 键点「下载 HEIC」，选取将链接文件下载到本机的选项。请保留原格式，避免导出为 JPG。
+Ten illustrated landscapes, from West Lake to the pastures of Nalati.
 
-**怎么预览全天？** 解压整套壁纸后双击 `index.html`，拖动时间轴、点「播放」或用方向键切换时段。所有作品按本地时间使用同一张时间表。
+|  |  |
+| :---: | :---: |
+| [![West Lake · Leifeng Pagoda Reflected · 6s preview](previews/huaxia/west-lake.jpg)](previews/huaxia/west-lake.gif)<br>**West Lake · Leifeng Pagoda Reflected**<br>[Download HEIC · 48 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/west-lake.heic)　[6s preview](previews/huaxia/west-lake.gif) | [![Guilin · A Raft on the Li River · 6s preview](previews/huaxia/li-river.jpg)](previews/huaxia/li-river.gif)<br>**Guilin · A Raft on the Li River**<br>[Download HEIC · 49.9 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/li-river.heic)　[6s preview](previews/huaxia/li-river.gif) |
+| [![Dunhuang · By Crescent Lake · 6s preview](previews/huaxia/crescent-lake.jpg)](previews/huaxia/crescent-lake.gif)<br>**Dunhuang · By Crescent Lake**<br>[Download HEIC · 49.6 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/crescent-lake.heic)　[6s preview](previews/huaxia/crescent-lake.gif) | [![Great Wall · Autumn on the Ridge · 6s preview](previews/huaxia/great-wall.jpg)](previews/huaxia/great-wall.gif)<br>**Great Wall · Autumn on the Ridge**<br>[Download HEIC · 51 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/great-wall.heic)　[6s preview](previews/huaxia/great-wall.gif) |
+| [![Huangshan · Pines Above the Clouds · 6s preview](previews/huaxia/huangshan.jpg)](previews/huaxia/huangshan.gif)<br>**Huangshan · Pines Above the Clouds**<br>[Download HEIC · 49.4 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/huangshan.heic)　[6s preview](previews/huaxia/huangshan.gif) | [![Forbidden City · Snow at the Corner Tower · 6s preview](previews/huaxia/forbidden-city.jpg)](previews/huaxia/forbidden-city.gif)<br>**Forbidden City · Snow at the Corner Tower**<br>[Download HEIC · 53.9 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/forbidden-city.heic)　[6s preview](previews/huaxia/forbidden-city.gif) |
+| [![Wuzhen · Lanterns on the Canal · 6s preview](previews/huaxia/wuzhen.jpg)](previews/huaxia/wuzhen.gif)<br>**Wuzhen · Lanterns on the Canal**<br>[Download HEIC · 52.8 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/wuzhen.heic)　[6s preview](previews/huaxia/wuzhen.gif) | [![Zhangjiajie · Clouds Between the Peaks · 6s preview](previews/huaxia/zhangjiajie.jpg)](previews/huaxia/zhangjiajie.gif)<br>**Zhangjiajie · Clouds Between the Peaks**<br>[Download HEIC · 46.9 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/zhangjiajie.heic)　[6s preview](previews/huaxia/zhangjiajie.gif) |
+| [![Yuanyang · Rice Terraces in Gold · 6s preview](previews/huaxia/yuanyang.jpg)](previews/huaxia/yuanyang.gif)<br>**Yuanyang · Rice Terraces in Gold**<br>[Download HEIC · 49.3 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/yuanyang.heic)　[6s preview](previews/huaxia/yuanyang.gif) | [![Nalati · Pastures Below the Snowline · 6s preview](previews/huaxia/nalati.jpg)](previews/huaxia/nalati.gif)<br>**Nalati · Pastures Below the Snowline**<br>[Download HEIC · 49.9 MB](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/nalati.heic)　[6s preview](previews/huaxia/nalati.gif) |
 
-`00:00`　`05:00`　`06:00`　`07:15`　`09:00`　`12:00`　`15:00`　`16:45`　`17:45`　`18:30`　`19:15`　`20:30`
+## Using the collection
+
+**Why does the image look still?** The desktop changes at 12 scheduled times. For example, the 15:00 frame stays until 16:45. Check that you picked the HEIC and that the mode is set to Dynamic if available. Select **Now** in the [gallery](https://wangate.github.io/OnePhoto24/?lang=en) to compare the current view.
+
+**Where is my file?** Check Downloads in Finder or your browser’s downloads list. If the link opens an image, use **Download Linked File** or **Save Link As** on the HEIC link. Keep the original format.
+
+**Can I preview it offline?** Unzip [OnePhoto24-4K.zip](https://github.com/wangate/OnePhoto24/releases/download/v1.1.0/OnePhoto24-4K.zip) and open `index.html`. Drag the timeline, choose **Play** or press the arrow keys. Select **English** or **简体中文** to switch languages.
+
+**Local change times**
+
+`00:00   05:00   06:00   07:15   09:00   12:00   15:00   16:45   17:45   18:30   19:15   20:30`
+
+[Photographers, sources and licenses](CREDITS.md) · [SHA-256 checksums](SHA256SUMS.txt)
 
 <details>
-<summary>校验下载的文件（可选）</summary>
+<summary>Check your download (optional)</summary>
 
-[SHA256SUMS.txt](SHA256SUMS.txt) 列出了全部 HEIC 的 SHA-256。单张下载可以在终端输入 `shasum -a 256 `，拖入文件并回车，再按文件名对照结果。整套下载后，在解压目录运行 `shasum -a 256 -c SHA256SUMS.txt`。
+For one file, run `shasum -a 256 filename.heic` with its actual path and compare the result to the checksum list. For the full collection, run `shasum -a 256 -c SHA256SUMS.txt` inside the extracted OnePhoto24 folder.
 
-[Verify.swift](tools/Verify.swift) 可在安装了 Swift 的 Mac 上解码各帧、检查尺寸及时间表。运行 `swift tools/Verify.swift wallpapers`，也可以把最后的参数改为其他存放壁纸的文件夹。
+If Swift is installed, `swift tools/Verify.swift wallpapers` decodes every frame and checks the dimensions, time schedule and light and dark indices. You can replace `wallpapers` with a folder containing a single HEIC.
 
 </details>

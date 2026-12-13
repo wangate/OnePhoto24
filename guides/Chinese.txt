@@ -1,0 +1,43 @@
+朝暮壁纸 · OnePhoto24  v1.1.0
+20 款 Mac 动态壁纸   /   4K 3840 × 2160   /   每天 12 个时段
+
+如何使用
+
+1. 解压后将整个文件夹放到「图片」等固定位置。双击 index.html 离线预览，右上角可以切换中英文。
+2. 在 wallpapers/huaxia 或 wallpapers/world 文件夹中选择一张 .heic 文件。
+3. 打开苹果菜单 → 系统设置 → 墙纸。在「你的照片」下点「添加照片 → 选取文件」，选中该文件，再点「打开」。
+   也可以从访达把文件拖到「墙纸」设置顶部的缩略图上。
+4. 如果有模式菜单，请选择「动态」。保留本地文件。设置完成后可以关闭画廊，无需安装其他软件。
+
+壁纸按 Mac 本地时间切换。6 秒动画用于预览，桌面会在下一个时段到来时才变化。
+00:00   05:00   06:00   07:15   09:00   12:00   15:00   16:45   17:45   18:30   19:15   20:30
+
+华夏朝暮
+
+西湖 · 雷峰塔影    wallpapers/huaxia/west-lake.heic
+桂林 · 漓江渔筏    wallpapers/huaxia/li-river.heic
+敦煌 · 月牙泉畔    wallpapers/huaxia/crescent-lake.heic
+长城 · 金岭秋色    wallpapers/huaxia/great-wall.heic
+黄山 · 松迎云海    wallpapers/huaxia/huangshan.heic
+故宫 · 角楼晴雪    wallpapers/huaxia/forbidden-city.heic
+乌镇 · 水巷灯影    wallpapers/huaxia/wuzhen.heic
+张家界 · 峰林云渡    wallpapers/huaxia/zhangjiajie.heic
+元阳 · 梯田流金    wallpapers/huaxia/yuanyang.heic
+那拉提 · 雪岭牧歌    wallpapers/huaxia/nalati.heic
+
+全球景观
+
+梦莲湖 · 十峰初照    wallpapers/world/moraine-lake.heic
+马特洪峰 · 晚霞如镜    wallpapers/world/matterhorn.heic
+优胜美地 · 峡谷长卷    wallpapers/world/yosemite.heic
+法罗群岛 · 入海瀑布    wallpapers/world/faroe-islands.heic
+纳米布沙海 · 沙脊分光    wallpapers/world/namib-sand-sea.heic
+圣克鲁斯沙洲 · 双海之间    wallpapers/world/santa-cruz-sandbar.heic
+马纳罗拉 · 崖上渔村    wallpapers/world/manarola.heic
+百内群峰 · 群峰破晓    wallpapers/world/torres-del-paine.heic
+拉迪格岛 · 潮水与花岗岩    wallpapers/world/la-digue.heic
+白天堂沙滩 · 浅海环沙    wallpapers/world/whitehaven-beach.heic
+
+摄影署名和许可见 CREDITS.md。
+https://wangate.github.io/OnePhoto24/?lang=zh
+https://support.apple.com/zh-cn/guide/mac-help/mchlp3013/mac
