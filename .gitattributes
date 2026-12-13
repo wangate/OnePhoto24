@@ -1,0 +1,7 @@
+* text=auto
+*.heic binary
+*.gif binary
+*.jpg binary
+*.html text eol=lf
+*.md text eol=lf
+*.swift text eol=lf

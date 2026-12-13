@@ -1,0 +1,15 @@
+.DS_Store
+._*
+.Spotlight-V100/
+.Trashes/
+*.zip
+*.tmp
+*.log
+.env
+.env.*
+.build/
+.swiftpm/
+资料与备份/
+
+# Distributed as individual GitHub Release assets
+/wallpapers/
